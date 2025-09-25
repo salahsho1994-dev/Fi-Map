@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_17b55b71ef05d1a4a6c30903ea1b4bd5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_17b55b71ef05d1a4a6c30903ea1b4bd5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_17b55b71ef05d1a4a6c30903ea1b4bd5 = L.map(
+                "map_17b55b71ef05d1a4a6c30903ea1b4bd5",
+                {
+                    center: [34.5, 25.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 3,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_49906f44f84568729660d29b0dfefa98 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var feature_group_2ae5598ea9b272018ff4f663bfe81038 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_d0790447b506f03ffe991fa7b2af87bc = L.marker(
+                [33.6374, 46.4227],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_bc07f145220ea89c96bb2ce3a655c92b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_d0790447b506f03ffe991fa7b2af87bc.setIcon(icon_bc07f145220ea89c96bb2ce3a655c92b);
+        
+    
+        var popup_d32ebd3fc623234dab14f4055daae6b2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ebc23a229b28f7c4fe837c1c478f64d8 = $(`<div id="html_ebc23a229b28f7c4fe837c1c478f64d8" style="width: 100.0%; height: 100.0%;">Ilam, Iran</div>`)[0];
+            popup_d32ebd3fc623234dab14f4055daae6b2.setContent(html_ebc23a229b28f7c4fe837c1c478f64d8);
+        
+
+        marker_d0790447b506f03ffe991fa7b2af87bc.bindPopup(popup_d32ebd3fc623234dab14f4055daae6b2)
+        ;
+
+        
+    
+    
+            marker_d0790447b506f03ffe991fa7b2af87bc.bindTooltip(
+                `<div>
+                     Ilam
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_56bee2a69c096ff4e02a01cf04e8ac57 = L.marker(
+                [34.3142, 47.065],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_7ebf0614e80ab8c73292b951b13c6d2d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_56bee2a69c096ff4e02a01cf04e8ac57.setIcon(icon_7ebf0614e80ab8c73292b951b13c6d2d);
+        
+    
+        var popup_8b467042a241e8419773ba7901ca3a50 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a429ce1c510e08506e05bac8b2bfec23 = $(`<div id="html_a429ce1c510e08506e05bac8b2bfec23" style="width: 100.0%; height: 100.0%;">Kermanshah, Iran</div>`)[0];
+            popup_8b467042a241e8419773ba7901ca3a50.setContent(html_a429ce1c510e08506e05bac8b2bfec23);
+        
+
+        marker_56bee2a69c096ff4e02a01cf04e8ac57.bindPopup(popup_8b467042a241e8419773ba7901ca3a50)
+        ;
+
+        
+    
+    
+            marker_56bee2a69c096ff4e02a01cf04e8ac57.bindTooltip(
+                `<div>
+                     Kermanshah
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_03525ce00a4eb35289daf14d71d6f663 = L.marker(
+                [35.7179, 52.068],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_9ebc9b569b1fe3c54e14ac448507f1cd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_03525ce00a4eb35289daf14d71d6f663.setIcon(icon_9ebc9b569b1fe3c54e14ac448507f1cd);
+        
+    
+        var popup_b2de610b0079ab0d809d198a9372d564 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_08f85fe4dd620035e95057f29580f65a = $(`<div id="html_08f85fe4dd620035e95057f29580f65a" style="width: 100.0%; height: 100.0%;">Damavand, Iran</div>`)[0];
+            popup_b2de610b0079ab0d809d198a9372d564.setContent(html_08f85fe4dd620035e95057f29580f65a);
+        
+
+        marker_03525ce00a4eb35289daf14d71d6f663.bindPopup(popup_b2de610b0079ab0d809d198a9372d564)
+        ;
+
+        
+    
+    
+            marker_03525ce00a4eb35289daf14d71d6f663.bindTooltip(
+                `<div>
+                     Damavand
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6a94caca083dab4ea62e54656048267a = L.marker(
+                [33.4878, 48.3558],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_535109b499eddbeb99990a727f2dcfed = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_6a94caca083dab4ea62e54656048267a.setIcon(icon_535109b499eddbeb99990a727f2dcfed);
+        
+    
+        var popup_d349946d1a8aaaaf1d8548b9c9525607 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_32f0866f616b166b0d08d1214c0eeacb = $(`<div id="html_32f0866f616b166b0d08d1214c0eeacb" style="width: 100.0%; height: 100.0%;">Lorestan (Khorramabad), Iran</div>`)[0];
+            popup_d349946d1a8aaaaf1d8548b9c9525607.setContent(html_32f0866f616b166b0d08d1214c0eeacb);
+        
+
+        marker_6a94caca083dab4ea62e54656048267a.bindPopup(popup_d349946d1a8aaaaf1d8548b9c9525607)
+        ;
+
+        
+    
+    
+            marker_6a94caca083dab4ea62e54656048267a.bindTooltip(
+                `<div>
+                     Lorestan (Khorramabad)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_78fbc521d168105806ebe49407e61c2a = L.marker(
+                [32.6546, 51.668],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_a9db04d03201c84debeb52c18900b6fd = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_78fbc521d168105806ebe49407e61c2a.setIcon(icon_a9db04d03201c84debeb52c18900b6fd);
+        
+    
+        var popup_27c23ff57054c2359099aa655fd0503a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f321415a9f93a99f2e195fe292999aea = $(`<div id="html_f321415a9f93a99f2e195fe292999aea" style="width: 100.0%; height: 100.0%;">Isfahan, Iran</div>`)[0];
+            popup_27c23ff57054c2359099aa655fd0503a.setContent(html_f321415a9f93a99f2e195fe292999aea);
+        
+
+        marker_78fbc521d168105806ebe49407e61c2a.bindPopup(popup_27c23ff57054c2359099aa655fd0503a)
+        ;
+
+        
+    
+    
+            marker_78fbc521d168105806ebe49407e61c2a.bindTooltip(
+                `<div>
+                     Isfahan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b130c7ceeb935f94f76773dbbf1dd8bc = L.marker(
+                [29.4963, 60.8629],
+                {}
+            ).addTo(feature_group_2ae5598ea9b272018ff4f663bfe81038);
+        
+    
+            var icon_44584b37737e6c9da3285d7a6cc50c51 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b130c7ceeb935f94f76773dbbf1dd8bc.setIcon(icon_44584b37737e6c9da3285d7a6cc50c51);
+        
+    
+        var popup_3bda2130b7990f12b4c655a4bbf22117 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e1fab54ff5f7bbd7b6fd473a20f6e4ef = $(`<div id="html_e1fab54ff5f7bbd7b6fd473a20f6e4ef" style="width: 100.0%; height: 100.0%;">Zahedan, Iran</div>`)[0];
+            popup_3bda2130b7990f12b4c655a4bbf22117.setContent(html_e1fab54ff5f7bbd7b6fd473a20f6e4ef);
+        
+
+        marker_b130c7ceeb935f94f76773dbbf1dd8bc.bindPopup(popup_3bda2130b7990f12b4c655a4bbf22117)
+        ;
+
+        
+    
+    
+            marker_b130c7ceeb935f94f76773dbbf1dd8bc.bindTooltip(
+                `<div>
+                     Zahedan
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_1f5866e38d8af6657415e3ebe59ff6e7 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_b0b70d4608936c566ea68386d167df69 = L.marker(
+                [36.1911, 44.0092],
+                {}
+            ).addTo(feature_group_1f5866e38d8af6657415e3ebe59ff6e7);
+        
+    
+            var icon_086133a7e698e35abe1d969c72bc48ad = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_b0b70d4608936c566ea68386d167df69.setIcon(icon_086133a7e698e35abe1d969c72bc48ad);
+        
+    
+        var popup_01627a0b202dee7ec421e3598ab7bd8e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0cab33413f6f2a5adb97e952a48f8eeb = $(`<div id="html_0cab33413f6f2a5adb97e952a48f8eeb" style="width: 100.0%; height: 100.0%;">Erbil, Iraq</div>`)[0];
+            popup_01627a0b202dee7ec421e3598ab7bd8e.setContent(html_0cab33413f6f2a5adb97e952a48f8eeb);
+        
+
+        marker_b0b70d4608936c566ea68386d167df69.bindPopup(popup_01627a0b202dee7ec421e3598ab7bd8e)
+        ;
+
+        
+    
+    
+            marker_b0b70d4608936c566ea68386d167df69.bindTooltip(
+                `<div>
+                     Erbil
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9f2e50508ebebf4822f5e643a2d663b9 = L.marker(
+                [35.5611, 45.4356],
+                {}
+            ).addTo(feature_group_1f5866e38d8af6657415e3ebe59ff6e7);
+        
+    
+            var icon_55b69d698c01c36d8ec90779c58ef5a4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9f2e50508ebebf4822f5e643a2d663b9.setIcon(icon_55b69d698c01c36d8ec90779c58ef5a4);
+        
+    
+        var popup_e3f35f607bcafae9123a29a52bb96f5d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_638a97d53f31fae1e41a56ecd12ed1bc = $(`<div id="html_638a97d53f31fae1e41a56ecd12ed1bc" style="width: 100.0%; height: 100.0%;">Sulaymaniyah, Iraq</div>`)[0];
+            popup_e3f35f607bcafae9123a29a52bb96f5d.setContent(html_638a97d53f31fae1e41a56ecd12ed1bc);
+        
+
+        marker_9f2e50508ebebf4822f5e643a2d663b9.bindPopup(popup_e3f35f607bcafae9123a29a52bb96f5d)
+        ;
+
+        
+    
+    
+            marker_9f2e50508ebebf4822f5e643a2d663b9.bindTooltip(
+                `<div>
+                     Sulaymaniyah
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3c1edb9d39faf82c474d928aed880c77 = L.marker(
+                [36.8671, 42.9885],
+                {}
+            ).addTo(feature_group_1f5866e38d8af6657415e3ebe59ff6e7);
+        
+    
+            var icon_b864d670c63698b0ceb5bf9a913be208 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3c1edb9d39faf82c474d928aed880c77.setIcon(icon_b864d670c63698b0ceb5bf9a913be208);
+        
+    
+        var popup_e1d14aeb5391ca39b076163e79e0ca8b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6debbdfaa94ffdc274b0ec1df8676f1c = $(`<div id="html_6debbdfaa94ffdc274b0ec1df8676f1c" style="width: 100.0%; height: 100.0%;">Duhok, Iraq</div>`)[0];
+            popup_e1d14aeb5391ca39b076163e79e0ca8b.setContent(html_6debbdfaa94ffdc274b0ec1df8676f1c);
+        
+
+        marker_3c1edb9d39faf82c474d928aed880c77.bindPopup(popup_e1d14aeb5391ca39b076163e79e0ca8b)
+        ;
+
+        
+    
+    
+            marker_3c1edb9d39faf82c474d928aed880c77.bindTooltip(
+                `<div>
+                     Duhok
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_ad42573c497450e65ba472abb172cb09 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_297465b91b4e14c1c09fa15caa7d0d4b = L.marker(
+                [50.561, 15.912],
+                {}
+            ).addTo(feature_group_ad42573c497450e65ba472abb172cb09);
+        
+    
+            var icon_a90d989866057e895e26a1926fa0377a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_297465b91b4e14c1c09fa15caa7d0d4b.setIcon(icon_a90d989866057e895e26a1926fa0377a);
+        
+    
+        var popup_d21a2e07a8fa5f0a2de0d6fb9f685a2d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_816664eb151d9a519c0cc1b144c9fa1a = $(`<div id="html_816664eb151d9a519c0cc1b144c9fa1a" style="width: 100.0%; height: 100.0%;">Trutnov, Czech Republic</div>`)[0];
+            popup_d21a2e07a8fa5f0a2de0d6fb9f685a2d.setContent(html_816664eb151d9a519c0cc1b144c9fa1a);
+        
+
+        marker_297465b91b4e14c1c09fa15caa7d0d4b.bindPopup(popup_d21a2e07a8fa5f0a2de0d6fb9f685a2d)
+        ;
+
+        
+    
+    
+            marker_297465b91b4e14c1c09fa15caa7d0d4b.bindTooltip(
+                `<div>
+                     Trutnov
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4d247a48ab5eae09eacbcdf58904f9a4 = L.marker(
+                [49.5938, 17.2509],
+                {}
+            ).addTo(feature_group_ad42573c497450e65ba472abb172cb09);
+        
+    
+            var icon_692ca118d5e15de0e0a9296d0481a5c4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4d247a48ab5eae09eacbcdf58904f9a4.setIcon(icon_692ca118d5e15de0e0a9296d0481a5c4);
+        
+    
+        var popup_90a0d532f3049c65f322822ebc092d63 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_410c86c8d1f3d3d2f7141263c0f18644 = $(`<div id="html_410c86c8d1f3d3d2f7141263c0f18644" style="width: 100.0%; height: 100.0%;">Olomouc, Czech Republic</div>`)[0];
+            popup_90a0d532f3049c65f322822ebc092d63.setContent(html_410c86c8d1f3d3d2f7141263c0f18644);
+        
+
+        marker_4d247a48ab5eae09eacbcdf58904f9a4.bindPopup(popup_90a0d532f3049c65f322822ebc092d63)
+        ;
+
+        
+    
+    
+            marker_4d247a48ab5eae09eacbcdf58904f9a4.bindTooltip(
+                `<div>
+                     Olomouc
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_083666566891baebbb480dff25e65a92 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_0f301d3cdfdbff3f45838cc955f580d5 = L.marker(
+                [41.3851, 2.1734],
+                {}
+            ).addTo(feature_group_083666566891baebbb480dff25e65a92);
+        
+    
+            var icon_1fc5a52a1e7726ddb4dd70096ed3be50 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_0f301d3cdfdbff3f45838cc955f580d5.setIcon(icon_1fc5a52a1e7726ddb4dd70096ed3be50);
+        
+    
+        var popup_ec68d9bd48c2db3a6167b79ec6778646 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_91334d0c79027c697734f31202817ac4 = $(`<div id="html_91334d0c79027c697734f31202817ac4" style="width: 100.0%; height: 100.0%;">Barcelona, Spain</div>`)[0];
+            popup_ec68d9bd48c2db3a6167b79ec6778646.setContent(html_91334d0c79027c697734f31202817ac4);
+        
+
+        marker_0f301d3cdfdbff3f45838cc955f580d5.bindPopup(popup_ec68d9bd48c2db3a6167b79ec6778646)
+        ;
+
+        
+    
+    
+            marker_0f301d3cdfdbff3f45838cc955f580d5.bindTooltip(
+                `<div>
+                     Barcelona
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_faac66e94ac29aef927ae69d4f760afd = L.marker(
+                [37.1773, -3.5986],
+                {}
+            ).addTo(feature_group_083666566891baebbb480dff25e65a92);
+        
+    
+            var icon_b297050ae1dee54e0ec79443ac54d12a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_faac66e94ac29aef927ae69d4f760afd.setIcon(icon_b297050ae1dee54e0ec79443ac54d12a);
+        
+    
+        var popup_5dd81646f2512750fb2cb70478bb3c84 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d66302fe65d5d7734e40a3fc6a54d932 = $(`<div id="html_d66302fe65d5d7734e40a3fc6a54d932" style="width: 100.0%; height: 100.0%;">Granada, Spain</div>`)[0];
+            popup_5dd81646f2512750fb2cb70478bb3c84.setContent(html_d66302fe65d5d7734e40a3fc6a54d932);
+        
+
+        marker_faac66e94ac29aef927ae69d4f760afd.bindPopup(popup_5dd81646f2512750fb2cb70478bb3c84)
+        ;
+
+        
+    
+    
+            marker_faac66e94ac29aef927ae69d4f760afd.bindTooltip(
+                `<div>
+                     Granada
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_668dced19f5550cf4c33c6d4275025f7 = L.marker(
+                [36.7213, -4.4214],
+                {}
+            ).addTo(feature_group_083666566891baebbb480dff25e65a92);
+        
+    
+            var icon_48cd02f7e93d6cd00f30dc54a581f578 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "purple", "prefix": "glyphicon"}
+            );
+            marker_668dced19f5550cf4c33c6d4275025f7.setIcon(icon_48cd02f7e93d6cd00f30dc54a581f578);
+        
+    
+        var popup_e3397538eed2eaf6a3e59afdda8d64f2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2b1340a74f39ff9a44541d1d5028533d = $(`<div id="html_2b1340a74f39ff9a44541d1d5028533d" style="width: 100.0%; height: 100.0%;">Malaga, Spain</div>`)[0];
+            popup_e3397538eed2eaf6a3e59afdda8d64f2.setContent(html_2b1340a74f39ff9a44541d1d5028533d);
+        
+
+        marker_668dced19f5550cf4c33c6d4275025f7.bindPopup(popup_e3397538eed2eaf6a3e59afdda8d64f2)
+        ;
+
+        
+    
+    
+            marker_668dced19f5550cf4c33c6d4275025f7.bindTooltip(
+                `<div>
+                     Malaga
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_1246e8139604e88f1df9aadad31b1b2f = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_dd4b51ac3774cb4a405eba9ce562044d = L.marker(
+                [48.7164, 21.2611],
+                {}
+            ).addTo(feature_group_1246e8139604e88f1df9aadad31b1b2f);
+        
+    
+            var icon_3c4f1151dda0d475c1a06c531ee23d08 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "orange", "prefix": "glyphicon"}
+            );
+            marker_dd4b51ac3774cb4a405eba9ce562044d.setIcon(icon_3c4f1151dda0d475c1a06c531ee23d08);
+        
+    
+        var popup_addc94cf167562cd8b29b797a174e928 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9959189d0d8226edf919a5e0376b6d37 = $(`<div id="html_9959189d0d8226edf919a5e0376b6d37" style="width: 100.0%; height: 100.0%;">Kosice, Slovakia</div>`)[0];
+            popup_addc94cf167562cd8b29b797a174e928.setContent(html_9959189d0d8226edf919a5e0376b6d37);
+        
+
+        marker_dd4b51ac3774cb4a405eba9ce562044d.bindPopup(popup_addc94cf167562cd8b29b797a174e928)
+        ;
+
+        
+    
+    
+            marker_dd4b51ac3774cb4a405eba9ce562044d.bindTooltip(
+                `<div>
+                     Kosice
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_697ee4c6add28c63b2d5d47b0a6660f5 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_d7a3ca25b19da68794e1c8698b03c8f5 = L.marker(
+                [43.0896, -79.0849],
+                {}
+            ).addTo(feature_group_697ee4c6add28c63b2d5d47b0a6660f5);
+        
+    
+            var icon_f4013ae4ca9534157565aea261691206 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_d7a3ca25b19da68794e1c8698b03c8f5.setIcon(icon_f4013ae4ca9534157565aea261691206);
+        
+    
+        var popup_142ffb460cb0cbd32fb682d5049792db = L.popup({"maxWidth": "100%"});
+
+        
+            var html_75d03380539b98ab8f2a2a8d641aa2f3 = $(`<div id="html_75d03380539b98ab8f2a2a8d641aa2f3" style="width: 100.0%; height: 100.0%;">Niagara Falls, Canada</div>`)[0];
+            popup_142ffb460cb0cbd32fb682d5049792db.setContent(html_75d03380539b98ab8f2a2a8d641aa2f3);
+        
+
+        marker_d7a3ca25b19da68794e1c8698b03c8f5.bindPopup(popup_142ffb460cb0cbd32fb682d5049792db)
+        ;
+
+        
+    
+    
+            marker_d7a3ca25b19da68794e1c8698b03c8f5.bindTooltip(
+                `<div>
+                     Niagara Falls
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2d0e0c4375c95219fc42d93bd13c3b6d = L.marker(
+                [42.3147, -83.0364],
+                {}
+            ).addTo(feature_group_697ee4c6add28c63b2d5d47b0a6660f5);
+        
+    
+            var icon_f50f6ec5f669179727b1690bdd62c020 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_2d0e0c4375c95219fc42d93bd13c3b6d.setIcon(icon_f50f6ec5f669179727b1690bdd62c020);
+        
+    
+        var popup_6f0cdf3b2df0c218c8ffa75f0e212397 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1dda56fc34d9880aefeeef148de2e4a4 = $(`<div id="html_1dda56fc34d9880aefeeef148de2e4a4" style="width: 100.0%; height: 100.0%;">Windsor, Canada</div>`)[0];
+            popup_6f0cdf3b2df0c218c8ffa75f0e212397.setContent(html_1dda56fc34d9880aefeeef148de2e4a4);
+        
+
+        marker_2d0e0c4375c95219fc42d93bd13c3b6d.bindPopup(popup_6f0cdf3b2df0c218c8ffa75f0e212397)
+        ;
+
+        
+    
+    
+            marker_2d0e0c4375c95219fc42d93bd13c3b6d.bindTooltip(
+                `<div>
+                     Windsor
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_53265a2e2ed7b9631cb05e76da724714 = L.marker(
+                [52.1332, -106.67],
+                {}
+            ).addTo(feature_group_697ee4c6add28c63b2d5d47b0a6660f5);
+        
+    
+            var icon_d48fed2913efdb42cc4a3dc84cb9e395 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_53265a2e2ed7b9631cb05e76da724714.setIcon(icon_d48fed2913efdb42cc4a3dc84cb9e395);
+        
+    
+        var popup_20385a545f0877791f3bcef61bb12774 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9f1e54c8b2f0f43697c0598e237d5a86 = $(`<div id="html_9f1e54c8b2f0f43697c0598e237d5a86" style="width: 100.0%; height: 100.0%;">Saskatoon (Saskatchewan), Canada</div>`)[0];
+            popup_20385a545f0877791f3bcef61bb12774.setContent(html_9f1e54c8b2f0f43697c0598e237d5a86);
+        
+
+        marker_53265a2e2ed7b9631cb05e76da724714.bindPopup(popup_20385a545f0877791f3bcef61bb12774)
+        ;
+
+        
+    
+    
+            marker_53265a2e2ed7b9631cb05e76da724714.bindTooltip(
+                `<div>
+                     Saskatoon (Saskatchewan)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_bc3a5b5e2cf096758f92854954f4cf53 = L.featureGroup(
+                {}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+    
+            var marker_7da5568993d52ab8929a99a8fcd2609f = L.marker(
+                [25.8007, 55.9762],
+                {}
+            ).addTo(feature_group_bc3a5b5e2cf096758f92854954f4cf53);
+        
+    
+            var icon_af50d8c30f1fc931f2e14a1f80c0f016 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_7da5568993d52ab8929a99a8fcd2609f.setIcon(icon_af50d8c30f1fc931f2e14a1f80c0f016);
+        
+    
+        var popup_8223bcf49ddf0960b7a0e618c4e2c8b8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_37871c97b41e2e9f346c775df4152afe = $(`<div id="html_37871c97b41e2e9f346c775df4152afe" style="width: 100.0%; height: 100.0%;">Ras Al Khaimah, UAE</div>`)[0];
+            popup_8223bcf49ddf0960b7a0e618c4e2c8b8.setContent(html_37871c97b41e2e9f346c775df4152afe);
+        
+
+        marker_7da5568993d52ab8929a99a8fcd2609f.bindPopup(popup_8223bcf49ddf0960b7a0e618c4e2c8b8)
+        ;
+
+        
+    
+    
+            marker_7da5568993d52ab8929a99a8fcd2609f.bindTooltip(
+                `<div>
+                     Ras Al Khaimah
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_35a8d4f5e0029ed847c0bfab4ccce9be = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_49906f44f84568729660d29b0dfefa98,
+                },
+                overlays :  {
+                    "Iran" : feature_group_2ae5598ea9b272018ff4f663bfe81038,
+                    "Iraq" : feature_group_1f5866e38d8af6657415e3ebe59ff6e7,
+                    "Czech Republic" : feature_group_ad42573c497450e65ba472abb172cb09,
+                    "Spain" : feature_group_083666566891baebbb480dff25e65a92,
+                    "Slovakia" : feature_group_1246e8139604e88f1df9aadad31b1b2f,
+                    "Canada" : feature_group_697ee4c6add28c63b2d5d47b0a6660f5,
+                    "UAE" : feature_group_bc3a5b5e2cf096758f92854954f4cf53,
+                },
+            };
+            L.control.layers(
+                layer_control_35a8d4f5e0029ed847c0bfab4ccce9be.base_layers,
+                layer_control_35a8d4f5e0029ed847c0bfab4ccce9be.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_17b55b71ef05d1a4a6c30903ea1b4bd5);
+        
+</script>
+</html>
